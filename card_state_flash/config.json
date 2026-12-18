@@ -1,0 +1,9 @@
+{
+    "new_color": "#3b82f6",
+    "learning_color": "#ef4444",
+    "relearning_color": "#ef4444",
+    "review_color": "#22c55e",
+    "border_width": 28,
+    "duration_ms": 800,
+    "opacity": 0.9
+}
