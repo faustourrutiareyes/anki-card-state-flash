@@ -12,9 +12,13 @@ The colors match the ones Anki uses for its own card counts. The flash fades in 
 
 ## Install
 
-1. Download [card_state_flash.ankiaddon](card_state_flash.ankiaddon).
-2. In Anki, go to Tools > Add-ons > Install from file and choose it.
+The add-on is on [AnkiWeb](https://ankiweb.net/shared/info/259848707).
+
+1. In Anki, go to Tools > Add-ons > Get Add-ons.
+2. Paste the code `259848707` and click OK.
 3. Restart Anki.
+
+You can also download [card_state_flash.ankiaddon](card_state_flash.ankiaddon) and install it with Tools > Add-ons > Install from file.
 
 The add-on works in Anki for desktop. The phone apps do not support add-ons.
 
